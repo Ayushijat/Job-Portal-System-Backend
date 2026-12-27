@@ -1,0 +1,35 @@
+
+# Maven
+target/
+
+# Java
+*.class
+*.log
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# VS Code
+.vscode/
+
+# Operating System
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Application secrets
+src/main/resources/application.properties
+
+# Temporary files
+*.tmp
+*.swp
